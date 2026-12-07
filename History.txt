@@ -1,0 +1,679 @@
+    1  cd scripts
+    2  ls
+    3  nano dockerfile
+    4  rm dockerfile
+    5  ls
+    6  nano dockerfile
+    7  cd ..
+    8  cd CA2_demo
+    9  cd lab10
+   10  clear
+   11  ls
+   12  cd docker-your-bash
+   13  clear
+   14  docker ps -a
+   15  cd ..
+   16  ls
+   17  cd docker-py2test
+   18  clear
+   19  ls
+   20  nano dockerfile
+   21  cat main.py
+   22  clear
+   23  docker build -t py2test .
+   24  docker run -t py2test
+   25  cd ..
+   26  clear
+   27  ls
+   28  cd docker-py2test
+   29  clear
+   30  ls
+   31  cd ..#
+   32  cd ..
+   33  cd docker-py3test
+   34  clear
+   35  ls
+   36  nano dockerfile
+   37  docker build -t py3test .
+   38  docker run -t py3test
+   39  ls
+   40  nano main.py
+   41  nano dockerfile
+   42  docker run -t py3test
+   43  docker build -t py3test .
+   44  docker build -t py3test2 .
+   45  docker run -t pytest2
+   46  docker run -t py3test2
+   47  nano dockerfile
+   48  docker build -t py3test3 .
+   49  docker run-t py3test3
+   50  docker run -t py3test3
+   51  clear
+   52  cd ..
+   53  ls
+   54  docker run -it ubuntu bash
+   55  clear
+   56  ls
+   57  CA2_demo
+   58  cd CA2_demo
+   59  clear
+   60  ls
+   61  mkdir python-report
+   62  clear
+   63  cd python-report
+   64  clear
+   65  ls
+   66  nano report.py
+   67  cat report.py
+   68  clera
+   69  clear
+   70  nano dockerfile
+   71  docker build -t repo report-image .
+   72  nano dockerfile
+   73  docker build -t report-image .
+   74  ls
+   75  nano dockerfile
+   76  docker build -t report-image .
+   77  docker run -t report-image
+   78  docker build -t report-runner .
+   79  docker run -t report-runner
+   80  cd ..
+   81  mkdir bash validator
+   82  cd bash-validator
+   83  cd bash validator
+   84  mkdir bash-validator
+   85  cd bash-validator
+   86  clear
+   87  nano check-length
+   88  bash check-length 324234
+   89  nano check-length
+   90  bash check-length 324234
+   91  nano check-length
+   92  bash check-length 324234
+   93  nano check-length
+   94  bash check-length 324234
+   95  nano check-length
+   96  bash check-length 324234
+   97  nano check-length
+   98  bash check-length 324234
+   99  clear
+  100  ls
+  101  bash check-length 8383878734
+  102  bash check-length 8383878734343243
+  103  bash check-length
+  104  nano dockerfile
+  105  docker build -t validator-image .
+  106  nano dockerfile
+  107  docker build -t validator-image .
+  108  nano dockerfile
+  109  docker build -t validator-image .
+  110  docker build -t ubuntu1 .
+  111  docker build -t debian1 .
+  112  docker build -t fedora .
+  113  docker run -it --name net-ubuntu ubuntu1 bash
+  114  docker ps -a
+  115  docker run -it --name net-debian debian1 bash
+  116  docker ps -a
+  117  clear
+  118  ls
+  119  cd CA2_demo
+  120  ls
+  121  mkdir lab11
+  122  git clone https://github.com/DavidBurgosTUD/lab11_prc
+  123  clear
+  124  ls
+  125  cd lab11
+  126  clear
+  127  ls
+  128  git clone https://github.com/DavidBurgosTUD/lab11_prc
+  129  ls
+  130  cd lab11_prc
+  131  clear
+  132  ls
+  133  clear
+  134  nano index.html
+  135  ls
+  136  CA2_demo
+  137  cd scripts
+  138  ls
+  139  nano basictest.yml
+  140  nano basictests.yml 
+  141  nano html.yml 
+  142  nano sh.yml
+  143  cd ..
+  144  nano .github/workflows/cicd.yml
+  145  ls
+  146  nano .github/workflows/cicd.yml
+  147  mkdir -p .github/workflows
+  148  nano .github/workflows/cicd.yml
+  149  ls
+  150  ls -la
+  151  cd lab11_prc
+  152  ls
+  153  mkdir -p .github/workflows
+  154  ls
+  155  ls -la
+  156  ls -la .github/workflows
+  157  mkdir .github
+  158  cd .github
+  159  mkdir workflows
+  160  cd workflows
+  161  ls
+  162  mkdir cicd.yml
+  163  rm cicd.yml
+  164  nano cicd2.yml
+  165  git add .
+  166  git commit -m "cicd v1"
+  167  git push -u origin main
+  168  cd ..
+  169  git add .
+  170  git commit -m "lo otro"
+  171  git push -u origin main
+  172  ls
+  173  cd github
+  174  cd .github
+  175  cd workflow
+  176  cd workflows
+  177  ls
+  178  nano cicd2.yml
+  179  rm cicd2.yml
+  180  nano cicd1.yml
+  181  cd ..
+  182  git add .
+  183  git commit -m "bla bla"
+  184  git push -u origin main
+  185  nano html.yml 
+  186  rm html.yml
+  187  nano html.yml
+  188  ls
+  189  rm basictest.yml
+  190  rm basictests.yml
+  191  rm basictests.ymlyy
+  192  ls
+  193  clear
+  194  ls
+  195  nano sh.yml
+  196  nano ejecute.sh
+  197  cd CA2_demo
+  198  clear
+  199  mkdir lab6
+  200  cd lab6
+  201  clear
+  202  gh repo create lab6 --public
+  203  gh api -X PUT lab6/U/R/DavidBurgos-collab/C
+  204  gh api -X PUT repos/DavidBurgosTUD/lab6/collaborators/DavidBurgos-collab
+  205  gh api repos/DavidBurgosTUD/lab6/collaborators/DavidBurgos-collab
+  206  gh api -X DELETE repos/DaavidBurgosTUD/lab6/collaborators/DavidBurgos-collab
+  207  gh api -X DELETE repos/DavidBurgosTUD/lab6/collaborators/DavidBurgos-collab
+  208  gh issue create --repo DavidBurgosTUD/lab6 --title "create helloworld echo file" --body "echo hello Pearse from lab6" --assignee DavidBurgosTUD --label enhancement 
+  209  clear
+  210  cd .
+  211  cd ..
+  212  git clone https://github.com/DavidBurgosTUD/lab11
+  213  ls
+  214  cd lab11
+  215  clear
+  216  ls
+  217  cd ..
+  218  ls
+  219  cd lab11
+  220  ls
+  221  git clone https://github.com/DavidBurgosTUD/lab11
+  222  ls
+  223  cd lab11
+  224  clear
+  225  ls
+  226  clwear
+  227  clear
+  228  nano index.html
+  229  mkdir .github
+  230  cd .github
+  231  mkdir worflow
+  232  cd workflow
+  233  mkdir workflow
+  234  cd workflow
+  235  nano cicd.yml
+  236  ls
+  237  cd ..
+  238  cd scripts
+  239  ls
+  240  cd htm.yml
+  241  nano html.yml
+  242  cd ..
+  243  cd CA2_practice
+  244  cd CA2_edmo
+  245  cd CA2_demo
+  246  cd lab11
+  247  ls
+  248  cd lab11
+  249  cd .github
+  250  cd workflow
+  251  nano cicd.yml
+  252  clear
+  253  cd ..
+  254  cd ..#
+  255  cd ..
+  256  cd scripts
+  257  ls
+  258  nano html.ymnl
+  259  nano html.yml
+  260  cd ..
+  261  cd CA2_demo
+  262  ls
+  263  cd lab11
+  264  cd .github
+  265  cd workflow
+  266  nano cicd.yml
+  267  cd ..
+  268  git add .
+  269  git commit -m "cicd v1"
+  270  git push -u origin main
+  271  ls
+  272  cd .github
+  273  cd workflow
+  274  nano cidc.yml
+  275  nano cicd.yml
+  276  cd ..
+  277  mkdir workflows
+  278  cd workflow
+  279  nano cicd.yml
+  280  cd ..
+  281  cd workflows
+  282  nano cicd1.yml
+  283  cd ..
+  284  git add .
+  285  git commit -m "el bueno"
+  286  git push -u origin main
+  287  ls
+  288  nano index.html
+  289  git add .
+  290  git commit -m
+  291  git commit -m "ahora si"
+  292  git push -u origin main
+  293  cd .github
+  294  cd workflows
+  295  cd ..
+  296  nano index.html
+  297  git add .
+  298  git commit -m "ahora siii"
+  299  git push -u origin main
+  300  cd .github
+  301  cd workflows
+  302  nano cicd.yml
+  303  ls
+  304  nano cicd1.yml
+  305  cd ..
+  306  nano index.html
+  307  git add .
+  308  git commit -m "porfavor"
+  309  git push -u origin main
+  310  ls
+  311  rm index.htmly
+  312  git add .
+  313  git commit -m "ahora?"
+  314  git push -u origin main
+  315  nano index.html
+  316  git add .
+  317  git commit -m "helooo"
+  318  git push -u origin main
+  319  cd .github
+  320  cd workflows
+  321  ls
+  322  nano cicd1.yml
+  323  cd ..
+  324  cd scripts
+  325  ls
+  326  nano html.yml
+  327  rm html.yml
+  328  nano html
+  329  cd ..
+  330  cd CA2_demo
+  331  cd .github
+  332  cd lab11
+  333  cd labqq
+  334  cd lab11
+  335  cd .github
+  336  cd workflows
+  337  ls
+  338  nano cicd1.yml
+  339  cd ..
+  340  cd scripts
+  341  ls
+  342  nano html
+  343  cat html
+  344  ls 
+  345  cd CA2_demo
+  346  gti clone https://github.com/DavidBurgosTUD/lab9
+  347  git clone https://github.com/DavidBurgosTUD/lab9
+  348  clear
+  349  ls
+  350  cd lab9
+  351  ls
+  352  celar
+  353  clear
+  354  gh label create EPIC --description "lalabel"
+  355  gh issue create --title "do lab9" --body "hazlo vago" --assignee DavidBurgosTUD --label EPIC 
+  356  gh issue create --title "create validate-data script" --body "dragon solar" --assignee DavidBurgosTUD --label enhancement 
+  357  nano validate.sh
+  358  bash validate.sh david 3434
+  359  bash validate.sh david 34344655656565556
+  360  bash validate.sh david
+  361  bash validate.sh david 34344
+  362  clear
+  363  cd ..
+  364  cd scripts
+  365  ls
+  366  cat sh.yml
+  367  cd ..
+  368  cd CA2_demo
+  369  cd lab9
+  370  clear
+  371  ls
+  372  nano hola.yaml
+  373  ls
+  374  nano hola.yaml
+  375  rm hola.yaml
+  376  ls
+  377  mkdir .github
+  378  cd .github
+  379  mkdir workflows
+  380  cd workflows
+  381  cd ..
+  382  gh issue create --title "create yaml test" --body "dragon lunar" --assignee DavidBurgosTUD --label enhancement  
+  383  cd .github
+  384  cd workflows
+  385  nano basic.yml
+  386  cd ..
+  387  ls
+  388  cat validate.sh
+  389  cd .github
+  390  cd workflows
+  391  nano basic.yml
+  392  cd ..
+  393  git add
+  394  git add .
+  395  git commit -m "algo"
+  396  git push -u origin main
+  397  clear
+  398  cd ..
+  399  clear
+  400  mkdir devops
+  401  cd devops
+  402  clear
+  403  mkdir week1
+  404  cd week1
+  405  cleaer
+  406  clear
+  407  hellow.sh
+  408  nano hellow.sh
+  409  bash hellow.sh
+  410  clear
+  411  git init -b main
+  412  git add .
+  413  git commit -m "hola"
+  414  git push -u origin
+  415  git commit hellow.sh
+  416  clear
+  417  cd ..
+  418  git clone https://github.com/DavidBurgosTUD/devops
+  419  ls
+  420  cd devops
+  421  clear
+  422  ls
+  423  nano hellow.sh
+  424  bash hellow.sh
+  425  clear
+  426  nano hellow.sh
+  427  git add hellow.sh
+  428  git commit -m "hola"
+  429  git push -u origin
+  430  clear
+  431  cd ..
+  432  gh label create EPIC --description "hola"
+  433  git clone https://github.com/DavidBurgosTUD/devopsPrj/issues
+  434  git clone https://github.com/DavidBurgosTUD/devopsPrj
+  435  clear
+  436  ls
+  437  cd devopsPrj
+  438  clear
+  439  gh label create --description "hola"
+  440  gh label create EPIC --description "hola"
+  441  clear
+  442  nano count1.ah
+  443  bash count1.sh
+  444  nano count1.ah
+  445  rm count1.ah
+  446  clear
+  447  nano count1.sh
+  448  bash count1.sh
+  449  bash count2.sh
+  450  nano count2.sh
+  451  nano count3.sh
+  452  nano count4.sh
+  453  cd ..
+  454  git clone https://github.com/DavidBurgosTUD/lab5
+  455  clear
+  456  cd lab5
+  457  ls
+  458  clear
+  459  git branch
+  460  nano count1.sh
+  461  nano count2.sh
+  462  bash count1.sh
+  463  bash count2.sh
+  464  git add .
+  465  git commit -m 
+  466  git commit -m "algo"
+  467  git push -u origin main
+  468  clear
+  469  gh issue create --title "Change count1" --body "solar 1" --assignee DavidBurgosTUD
+  470  gh issue create --title "Change count1" --body "solar 1" --assignee DavidBurgosTUD --label enhancement
+  471  gh issue create --title "Change count" --body "lunar 1" --assignee DavidBurgosTUD --label enhancement
+  472  git switch -c ONE-V1
+  473  git branch
+  474  nano count1.sh
+  475  git add .
+  476  git commit -m "changed"
+  477  git push -u origin
+  478  git push -u origin ONE-V1
+  479  git switch -c ONE-V2
+  480  git branch
+  481  nano count1.sh
+  482  git add .
+  483  git commit -m "commit 2"
+  484  git push -u origin ONE-V2
+  485  git pull origin main
+  486  git merge origin main
+  487  git branch ONE-V1
+  488  git switch ONE-V1
+  489  git pull origin main
+  490  git merge origin main
+  491  git switch main
+  492  git pull origin main
+  493  git merge origin main
+  494  git merge
+  495  git merge ONE-V1
+  496  cat count1.sh
+  497  git merge ONE-V2
+  498  git push origin main
+  499  git merge ONE-v2
+  500  git merge ONE-V2
+  501  clear
+  502  mkdir ca2
+  503  cd ca2
+  504  git clone pearse1104/DevOpsCA2q1
+  505  git clone https://github.com/pearse1104/DevOpsCA2q1
+  506  ls
+  507  cd DevOpsCA2q1
+  508  ls
+  509  git remote add origin https://github.com/DavidBurgosTUD/DevOpsCA2q1
+  510  clear
+  511  ls
+  512  Hitory.txt
+  513  clear
+  514  ls
+  515  cat cicd.yml
+  516  cd ..
+  517  cd DevopsCA2q1
+  518  cd DevOpsCA2q1
+  519  ls
+  520  cat index.html
+  521  cd ..
+  522  git clone https://github.com/DavidBurgosTUD/DevOpsCA2q1
+  523  cd DevOpsCA2
+  524  cd DevOpsCA2q1
+  525  git clone https://github.com/DavidBurgosTUD/DevOpsCA2q1
+  526  clear
+  527  ls
+  528  cd DevOpsCA2q1
+  529  ls
+  530  cd ..
+  531  ls
+  532  cat cicd.yml
+  533  cat index.html
+  534  cd DevOpsCA2q1
+  535  nano index.html
+  536  nano cicd.yml
+  537  clear
+  538  ls
+  539  nano index.html
+  540  ls
+  541  cay cicd.yml
+  542  cat cicd.yml
+  543  clear
+  544  ls
+  545  nano cicd.yml
+  546  cd ..
+  547  cat cicd.yml
+  548  clear
+  549  cd DevOpsCA2q1
+  550  ls
+  551  rm cicd.yml
+  552  mkdir .github
+  553  cd .github
+  554  mkdir workflows
+  555  cd workflows
+  556  nano cicd.yml
+  557  cd ..
+  558  nano index.html
+  559  git add .
+  560  git commit -m "pushing q1"
+  561  push -u origin main
+  562  git push -u origin main
+  563  cd .github
+  564  cd workflows
+  565  nano cicd.yml
+  566  cd ..
+  567  ls
+  568  cd ..
+  569  cd scripts
+  570  ls
+  571  cat sh.yml
+  572  cd ..
+  573  ls
+  574  cd ca2
+  575  cd DevOpsCA2q1
+  576  cd .github
+  577  cd workflows
+  578  nano cicd.yml
+  579  cd ..
+  580  nano index.html
+  581  git add .
+  582  git commit -m "push test 2"
+  583  git push -u roigin main
+  584  git push -u origin main
+  585  cd ,github
+  586  cd .github
+  587  cd workflows
+  588  nano cicd.yml
+  589  cd ..
+  590  nano index.html
+  591  git add .
+  592  git commit -m "push test 3"
+  593  git push -u origin main
+  594  nano index.html
+  595  git add .
+  596  git commit -m "push test 3"
+  597  git push -u origin main
+  598  whoami > Me.txt
+  599  history > History.txt
+  600  git add .
+  601  git commit -m "history"
+  602  git push -u origin main
+  603  cd ..
+  604  git clone https://github.com/pearse1104/DevOpsCA2q2
+  605  ls
+  606  cd DevOpsCA2q2
+  607  ls
+  608  git clone https://github.com/DavidBurgosTUD/DevOpsCA2q2
+  609  cd DevOpsCA2q2
+  610  git remote add origin https://github.com/pearse1104/DevOpsCA2q2
+  611  git push -u origin
+  612  cd ..
+  613  ls
+  614  cat bash-ci.yml
+  615  cat hello.sh
+  616  cat index.html
+  617  cd DevOpsCA2q2
+  618  ls
+  619  nano bash-ci.yml
+  620  rm bash-ci.yml
+  621  nano index.html
+  622  cd ..
+  623  nano hello.sh
+  624  cd DevOpsCA2
+  625  cd DevOpsCA2q2
+  626  nano hello.sh
+  627  cd ..
+  628  cd DevOpsCA2q1
+  629  ls
+  630  cat cicd.yml
+  631  cd ..
+  632  cd DevOpsCA2q2
+  633  ls
+  634  cd DevOpsCA2q2
+  635  mkdir .github
+  636  cd .github
+  637  mkdir workflows
+  638  cd workflows
+  639  nano bash-ci.yml
+  640  cd ..
+  641  ls
+  642  nano hello.sh
+  643  git add .
+  644  git commit -m "q2 push 1"
+  645  git push -u origin main
+  646  cd .github
+  647  cd workflows
+  648  nano cicd.yml
+  649  ls
+  650  nano bash-ci.yml
+  651  cd ..
+  652  nano hello.sh
+  653  git add .
+  654  git commit -m "push 2"
+  655  git push -u origin main
+  656  nano hello.sh
+  657  git add .
+  658  git commit -m "push 3"
+  659  git push -u origin main
+  660  cd .github
+  661  cd workflows
+  662  nano bash-ci.yml
+  663  cd ..
+  664  git switch -c BASH-CI
+  665  ls
+  666  nano hello.sh
+  667  git add .
+  668  git commit -m "push only to BASH-CI"
+  669  git push -u origin BASH-CI
+  670  git switch main
+  671* 
+  672  git merge BASH-CI
+  673  git push origin main
+  674  nano hello.sh
+  675  git add .
+  676  git commit -m "should fail"
+  677  git push origin main
+  678  whoami > Me.txt
+  679  history > History.txt
